@@ -11,8 +11,6 @@ import subprocess
 import time
 import uuid
 
-import utils.transport
-import utils.session
 REPO = Path(__file__).resolve().parent.parent
 PACKAGE = "io.github.pgodlews.wormhole"
 
